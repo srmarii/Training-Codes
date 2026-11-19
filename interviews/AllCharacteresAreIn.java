@@ -1,4 +1,3 @@
-
 /*
 write a letter by cutting each character 
 two strings 
