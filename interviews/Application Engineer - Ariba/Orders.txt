@@ -1,0 +1,52 @@
+You receive a raw list of order line items. Each record is a comma-separated string: orderId,itemName,price.
+
+Print each order on one line: OrderId: <id>, Order Total: <total>
+
+Input:
+[
+  "O1,Apple,10",
+  "O1,Mango,15",
+  "O2,Banana,5",
+  "O1,Apple,30",   // duplicate Apple in O1 — overwrite: Apple is now 30
+  "O1,Apple,-5",   // invalid price — skip, Apple stays 30
+  "O3,,8",         // blank itemName — skip
+  "O2,Grape,-1"    // invalid price — skip
+  "02,Apple,20"
+]
+
+  "O1,Mango,15",
+  "O2,Banana,5",
+  "O1,Apple,30",   // duplicate Apple in O1 — overwrite: Apple is now 30
+  "02,Apple,20"
+
+Output:
+OrderId: O1, Order Total: 45
+OrderId: O2, Order Total: 25
+
+public static void processOrders(List<String> raw) {
+    String rawOrder;
+
+    HashMap<String, String> hash1 = new HashMap<>();
+    //key = id
+    //value = key = name
+    //value = price
+    HashMap<String, hash1> rawHash = new HashMap<>();
+    
+    
+    for(int i = 0; i< raw.length; i++){
+        rawId = raw.split(",");
+        rawName = raw.split(",");
+        rawPrice = raw.split(",");
+        
+        if(rawPrice < 0 || rawName.isEmpty){
+            hash1.put(rawName, rawPrice);
+            rawHash.put(rawId, hash1);
+        } else{
+            break;
+        }
+    }
+    
+    for(rawHash.keySet){
+    }
+    
+}
